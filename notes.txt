@@ -1,0 +1,17 @@
+Add Expense
+View Expenses
+Update Expense
+Delete Expense
+Search Expense
+Total Expense
+Monthly Report
+Exit
+
+databse schema 
+create table expences(
+	ExpenseID int primary key,
+	ExpenseTitle varchar(60),
+	Amount int,
+	Category varchar(30),
+	Dateof date
+);
