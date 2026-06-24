@@ -1,0 +1,60 @@
+create database ExpenseTracker;
+use ExpenseTracker;
+
+create table expences(
+	ExpenseID int primary key,
+	ExpenseTitle varchar(60),
+	Amount int,
+	Category varchar(30),
+	Dateof date
+);
+
+select * from expences;
+SHOW PROCESSLIST;
+SHOW TABLE STATUS LIKE 'expences';
+
+
+
+insert into expences values(1,"SHOES",3000,"footwear","2024-04-01");
+
+SET SQL_SAFE_UPDATES = 0;
+
+
+
+
+INSERT INTO expences VALUES
+(3,"BURGER",250,"Food","2024-04-03"),
+(4,"PETROL",1500,"Travel","2024-04-05"),
+(5,"TSHIRT",800,"Clothing","2024-04-07"),
+(6,"MOVIE",500,"Entertainment","2024-04-10"),
+(7,"BOOK",450,"Education","2024-04-12"),
+(8,"PIZZA",700,"Food","2024-04-15"),
+(9,"BUS TICKET",200,"Travel","2024-04-18"),
+(10,"HEADPHONES",2500,"Electronics","2024-04-20"),
+(11,"COFFEE",180,"Food","2024-04-22"),
+(12,"LAPTOP BAG",1200,"Accessories","2024-05-02"),
+(13,"NOTEBOOK",150,"Education","2024-05-04"),
+(14,"PETROL",1800,"Travel","2024-05-06"),
+(15,"SHIRT",1000,"Clothing","2024-05-08"),
+(16,"NETFLIX",649,"Entertainment","2024-05-10"),
+(17,"SANDWICH",220,"Food","2024-05-12"),
+(18,"MOUSE",750,"Electronics","2024-05-15"),
+(19,"TRAIN TICKET",900,"Travel","2024-05-18"),
+(20,"PEN",50,"Education","2024-05-20"),
+(21,"SNEAKERS",3500,"Footwear","2024-05-25"),
+(22,"BIRYANI",400,"Food","2024-06-01"),
+(23,"PETROL",2000,"Travel","2024-06-03"),
+(24,"JEANS",1500,"Clothing","2024-06-05"),
+(25,"MOVIE",600,"Entertainment","2024-06-08"),
+(26,"KEYBOARD",1200,"Electronics","2024-06-10"),
+(27,"BOOK",550,"Education","2024-06-12"),
+(28,"PIZZA",800,"Food","2024-06-15"),
+(29,"SHOES",2800,"Footwear","2024-06-18"),
+(30,"AIRPODS",4500,"Electronics","2024-06-20"),
+(31,"BUS PASS",1000,"Travel","2024-06-25");
+
+
+
+
+select * from expences;
+
